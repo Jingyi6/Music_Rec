@@ -1,0 +1,1 @@
+This code takes in a given file (file should include different artists), and provides the user different options to choose from. Depending on users choice, the code will provide a music recommendation or other information regarding the different artists based on the given files.
